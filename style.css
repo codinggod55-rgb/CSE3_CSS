@@ -1,0 +1,32 @@
+.product{
+    margin: 4px;
+    padding: 5px;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    height: 220px;
+    width: 180px;
+    
+}
+#book{
+    background-color: bisque;
+}
+#headphone{
+    background-color: maroon;
+}
+#watch{
+    background-color: aqua;
+}
+.productCards{
+    margin: 2px;
+    padding: 4px;
+    border: 2px solid black;
+    width: 650px;
+    text-align: center;
+
+    
+    
+}
+.hello{
+    text-align: left;
+}
